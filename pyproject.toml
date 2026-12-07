@@ -75,7 +75,7 @@ dependencies = [
     # Config & Utilities
     "pydantic>=2.0.0",
     "pydantic-settings>=2.0.0",
-    "python-dotenv>=1.0.0",
+    "python-dotenv>=1.2.4",
     "structlog>=24.0.0",
     # Semantic embeddings (optional — fallback to hash-based if missing)
     "sentence-transformers>=3.0.0; sys_platform == 'win32'",
