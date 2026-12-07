@@ -80,7 +80,7 @@ dependencies = [
     # Semantic embeddings (optional — fallback to hash-based if missing)
     "sentence-transformers>=3.0.0; sys_platform == 'win32'",
     # Async HTTP (for API toolkit)
-    "httpx>=0.27.0",
+    "httpx>=0.29.0",
     "dnspython>=2.6.1",
     "tenacity>=9.0.0",
     "prompt-toolkit>=3.0.53",
