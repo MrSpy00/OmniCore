@@ -73,7 +73,7 @@ dependencies = [
     "onnxruntime>=1.17.0; sys_platform == 'win32'",
     "faster-whisper>=1.0.0; sys_platform == 'win32'",
     # Config & Utilities
-    "pydantic>=2.0.0",
+    "pydantic>=2.14.4",
     "pydantic-settings>=2.0.0",
     "python-dotenv>=1.0.0",
     "structlog>=24.0.0",
