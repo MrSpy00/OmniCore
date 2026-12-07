@@ -36,7 +36,7 @@ dependencies = [
     "fastapi>=0.110.0",
     "uvicorn>=0.28.0",
     # OS toolkit
-    "psutil>=5.9.0",
+    "psutil>=7.2.2",
     "pywin32>=306; sys_platform == 'win32'",
     # Clipboard
     "pyperclip>=1.9.0",
