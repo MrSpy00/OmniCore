@@ -67,7 +67,7 @@ dependencies = [
     # Windows UI Automation (Faz 1)
     "comtypes>=1.4.0; sys_platform == 'win32'",
     # Spotlight GUI (Faz 2)
-    "customtkinter>=5.2.0",
+    "customtkinter>=6.0.0",
     "keyboard>=0.13.5; sys_platform == 'win32'",
     # Voice VAD & Offline STT (Faz 3)
     "onnxruntime>=1.17.0; sys_platform == 'win32'",
