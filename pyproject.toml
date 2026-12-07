@@ -71,7 +71,7 @@ dependencies = [
     "keyboard>=0.13.5; sys_platform == 'win32'",
     # Voice VAD & Offline STT (Faz 3)
     "onnxruntime>=1.17.0; sys_platform == 'win32'",
-    "faster-whisper>=1.0.0; sys_platform == 'win32'",
+    "faster-whisper>=1.2.1; sys_platform == 'win32'",
     # Config & Utilities
     "pydantic>=2.0.0",
     "pydantic-settings>=2.0.0",
